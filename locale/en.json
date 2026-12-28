@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agent bridge",
+    "description": "Exposes an HTTP API so external coding agents can drive DSH conversations and choose models and reasoning effort.",
+    "detail": "docs/DETAIL.md"
+  }
+}

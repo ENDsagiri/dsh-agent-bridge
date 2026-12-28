@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agent 桥接",
+    "description": "对外提供 HTTP 接口，让外部编码代理调用 DSH 对话、选择模型与思考强度。",
+    "detail": "docs/DETAIL.md"
+  }
+}
